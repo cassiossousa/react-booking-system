@@ -20,6 +20,8 @@ highlights:
   - Responsive UI
 ---
 
+[English](README.md) | [Português (pt-BR)](README.pt-BR.md)
+
 # React Booking System
 
 A modern booking management system built with React, TypeScript, and Redux Toolkit.
